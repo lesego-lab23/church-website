@@ -47,6 +47,11 @@ export class HomeComponent {
       image: 'assets/leader-1.jpeg',
       name: 'Riaan Botha',
       title: 'Senior Pastor'
+    },
+    {
+      image: 'assets/leader-2.jpeg',
+      name: 'Sakhile Mkhabela',
+      title: 'Door Director'
     }
   ];
 
